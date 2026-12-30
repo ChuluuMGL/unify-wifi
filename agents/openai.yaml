@@ -1,0 +1,4 @@
+interface:
+  display_name: "家庭与办公室统一 Wi-Fi"
+  short_description: "为多台路由器配置同一 Wi-Fi，验证自动漫游和跨接入点的设备互访"
+  default_prompt: "请用 $unify-wifi 帮我统一多台路由器的 Wi-Fi，让人走动时不用手动切网，设备跨房间也能互相找到。先只读检查接线、组网与网络分区。"
